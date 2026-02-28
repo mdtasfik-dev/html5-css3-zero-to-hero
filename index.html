@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="description" content="বাংলায় সম্পূর্ণ HTML5 ও CSS3 শেখার গাইড। Beginner থেকে Advanced।">
+<meta name="theme-color" content="#09090d" id="theme-meta">
+<title>HTML & CSS — 0 to Hero | MD.Tasfik</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="cover" id="cover">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="cinner">
+    <!-- <div class="c-eye"><span class="c-dot"></span> সম্পূর্ণ বাংলা + ইংরেজি গাইড</div> -->
+    <div class="c-eye"><span class="c-dot"></span>Crafting modern, interactive web experiences.</div>
+    <h1 class="c-title">
+      <span class="c-html">HTML5</span> &amp; <span class="c-css">CSS3</span><br>
+      <span class="c-hero">Zero to Hero</span>
+    </h1>
+    <p class="c-sub">বাংলায় শিখুন, ইংরেজিতে বুঝুন। All concept, real example আর live preview এক জায়গায়।</p>
+    <div class="c-stats">
+      <div class="cst"><span class="cst-n">24</span><span class="cst-l">Chapter</span></div>
+      <div class="cst"><span class="cst-n">100+</span><span class="cst-l">Example</span></div>
+      <div class="cst"><span class="cst-n">2</span><span class="cst-l">ভাষা</span></div>
+      <div class="cst"><span class="cst-n">Free</span><span class="cst-l">সম্পূর্ণ</span></div>
+    </div>
+    <div class="c-btns">
+      <button class="btn-start" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'})">🚀 Let's start learning</button>
+      <a class="btn-gh" href="https://github.com/mdtasfik-dev" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        @mdtasfik-dev
+      </a>
+    </div>
+    <div class="c-pills">
+      <span class="cpill">HTML5</span><span class="cpill">CSS3</span><span class="cpill">Flexbox</span>
+      <span class="cpill">Grid</span><span class="cpill">Animation</span><span class="cpill">Responsive</span><span class="cpill">Bilingual</span>
+    </div>
+  </div>
+  <div class="c-scroll" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'})">scroll<div class="c-arr"></div></div>
+</section>
+
+<div class="app" id="app">
+  <div class="ov" id="overlay" onclick="closeSidebar()"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">HTML &amp; CSS</div>
+      <div class="brand-sub">0 to Hero — MD.Tasfik</div>
+    </div>
+    <div class="prog-w">
+      <div class="prog-row"><span>প্রগ্রেস</span><span id="prog-pct">0%</span></div>
+      <div class="prog-tr"><div class="prog-f" id="prog-f" style="width:0%"></div></div>
+    </div>
+    <div class="nav-g">
+      <span class="nav-gl">📄 HTML5</span>
+      <button class="nb active" onclick="switchTab(0)" id="nb0"><span class="nb-n">01</span>HTML কি?<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(1)" id="nb1"><span class="nb-n">02</span>HTML স্ট্রাকচার<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(2)" id="nb2"><span class="nb-n">03</span>ট্যাগ, এলিমেন্ট, অ্যাট্রিবিউট<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(3)" id="nb3"><span class="nb-n">04</span>টেক্সট এলিমেন্ট<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(4)" id="nb4"><span class="nb-n">05</span>লিংক ও ইমেজ<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(5)" id="nb5"><span class="nb-n">06</span>লিস্ট ও টেবিল<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(6)" id="nb6"><span class="nb-n">07</span>ফর্ম ও ইনপুট<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(7)" id="nb7"><span class="nb-n">08</span>Semantic HTML<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(8)" id="nb8"><span class="nb-n">09</span>মিডিয়া এলিমেন্ট<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(9)" id="nb9"><span class="nb-n">10</span>HTML5 নতুন ফিচার<span class="nb-done">✓</span></button>
+    </div>
+    <div class="nav-g">
+      <span class="nav-gl">🎨 CSS3</span>
+      <button class="nb" onclick="switchTab(10)" id="nb10"><span class="nb-n">11</span>CSS কি?<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(11)" id="nb11"><span class="nb-n">12</span>সিলেক্টর<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(12)" id="nb12"><span class="nb-n">13</span>বক্স মডেল<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(13)" id="nb13"><span class="nb-n">14</span>টাইপোগ্রাফি<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(14)" id="nb14"><span class="nb-n">15</span>রঙ ও ব্যাকগ্রাউন্ড<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(15)" id="nb15"><span class="nb-n">16</span>Display ও Position<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(16)" id="nb16"><span class="nb-n">17</span>Flexbox<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(17)" id="nb17"><span class="nb-n">18</span>CSS Grid<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(18)" id="nb18"><span class="nb-n">19</span>Responsive Design<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(19)" id="nb19"><span class="nb-n">20</span>Animation<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(20)" id="nb20"><span class="nb-n">21</span>CSS ভেরিয়েবল<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(21)" id="nb21"><span class="nb-n">22</span>CSS3 নতুন ফিচার<span class="nb-done">✓</span></button>
+    </div>
+    <div class="nav-g">
+      <span class="nav-gl">🛠️ প্রজেক্ট</span>
+      <button class="nb" onclick="switchTab(22)" id="nb22"><span class="nb-n">23</span>পোর্টফোলিও প্রজেক্ট<span class="nb-done">✓</span></button>
+      <button class="nb" onclick="switchTab(23)" id="nb23"><span class="nb-n">24</span>Cheat Sheet<span class="nb-done">✓</span></button>
+    </div>
+  </aside>
+
+  <div class="main-w">
+    <div class="topbar">
+      <div class="tb-l">
+        <button class="mob-btn" onclick="toggleSidebar()" aria-label="Menu">☰</button>
+        <div>
+          <div class="tb-title" id="tb-title">HTML কি?</div>
+          <div class="tb-sub" id="tb-sub">Chapter 1 of 24</div>
+        </div>
+      </div>
+      <div class="tb-r">
+        <button class="nav-arr" id="btn-prev" onclick="goNav(-1)" disabled>← আগে</button>
+        <button class="nav-arr" id="btn-next" onclick="goNav(1)">পরে →</button>
+        <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" title="Theme toggle" aria-label="Toggle light/dark mode">🌙</button>
+      </div>
+    </div>
+
+    <div class="ca" id="ca">
+
+      <!-- CH01 -->
+      <div class="tp active" id="tp0">
+        <div class="ch"><div class="ch-tag">Chapter 01 / HTML5</div><h2>HTML <em>কি?</em></h2><p>ওয়েবপেজের ভিত্তি — যা ছাড়া কোনো ওয়েবসাইটই সম্ভব না।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd b">Foundation</span></div></div>
+        <div class="st">HTML এর পরিচয়</div>
+        <div class="bili"><div class="bili-tabs"><button class="blt active" onclick="switchBili(this)">বাংলা</button><button class="blt" onclick="switchBili(this)">English</button></div><div class="bili-body"><div class="blp active"><strong>HTML = HyperText Markup Language</strong><br>HTML হলো ওয়েবপেজের <strong>কাঠামো</strong> তৈরির ভাষা। এটা কোনো programming language না — এটা একটা <strong>markup language</strong>।<br><br>ব্রাউজার HTML পড়ে এবং সেই অনুযায়ী পেজ দেখায়। তুমি যখন কোনো ওয়েবসাইটে যাও, ব্রাউজার HTML ফাইল ডাউনলোড করে এবং render করে।</div><div class="blp"><strong>HTML = HyperText Markup Language</strong><br>HTML is the <strong>skeleton</strong> of every webpage. It's not a programming language — it's a <strong>markup language</strong> that tells browsers how to structure content.</div></div></div>
+        <div class="st">HTML দিয়ে কি করা যায়?</div>
+        <div class="fg"><div class="fi"><div class="fi-ic">📝</div><div class="fi-t">Text Formatting</div><div class="fi-d">Heading, paragraph, bold, italic</div></div><div class="fi"><div class="fi-ic">🔗</div><div class="fi-t">Links & Images</div><div class="fi-d">এক পেজ থেকে আরেক পেজে যাওয়া</div></div><div class="fi"><div class="fi-ic">📋</div><div class="fi-t">Forms</div><div class="fi-d">User থেকে তথ্য নেওয়া</div></div><div class="fi"><div class="fi-ic">🎬</div><div class="fi-t">Media</div><div class="fi-d">Video, audio embed করা</div></div><div class="fi"><div class="fi-ic">📊</div><div class="fi-t">Tables</div><div class="fi-d">Data টেবিল আকারে দেখানো</div></div><div class="fi"><div class="fi-ic">🏗️</div><div class="fi-t">Structure</div><div class="fi-d">Header, footer দিয়ে layout তৈরি</div></div></div>
+        <div class="st">HTML ফাইল কেমন দেখতে?</div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">&lt;!-- একটা basic HTML ফাইল --&gt;</span>
+<span class="tg">&lt;!DOCTYPE html&gt;</span>
+<span class="tg">&lt;html&gt;</span>
+  <span class="tg">&lt;head&gt;</span>
+    <span class="tg">&lt;title&gt;</span>আমার পেজ<span class="tg">&lt;/title&gt;</span>
+  <span class="tg">&lt;/head&gt;</span>
+  <span class="tg">&lt;body&gt;</span>
+    <span class="tg">&lt;h1&gt;</span>হ্যালো ওয়ার্ল্ড!<span class="tg">&lt;/h1&gt;</span>
+    <span class="tg">&lt;p&gt;</span>এটা আমার প্রথম ওয়েবপেজ।<span class="tg">&lt;/p&gt;</span>
+  <span class="tg">&lt;/body&gt;</span>
+<span class="tg">&lt;/html&gt;</span></pre></div></div>
+        <div class="pv"><div class="pv-bar"><div class="pv-d"><span></span><span></span><span></span></div><span class="pv-l">Browser Preview</span></div><div class="pv-b"><h1 style="font-size:1.6rem;margin-bottom:6px">হ্যালো ওয়ার্ল্ড!</h1><p>এটা আমার প্রথম ওয়েবপেজ।</p></div></div>
+        <div class="ib tip"><strong>💡 TIP</strong>HTML ফাইলের extension হয় <code>.html</code> — যেমন <code>index.html</code></div>
+        <div class="ib note"><strong>📌 NOTE</strong>HTML শিখতে কোনো setup লাগে না — Notepad বা VS Code খুলে লেখো, ব্রাউজারে drag-drop করো।</div>
+      </div>
+
+      <!-- CH02 -->
+      <div class="tp" id="tp1">
+        <div class="ch"><div class="ch-tag">Chapter 02 / HTML5</div><h2>HTML <em>স্ট্রাকচার</em></h2><p>DOCTYPE, html, head, body — প্রতিটি HTML ফাইলের মূল কাঠামো।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd y">Must Know</span></div></div>
+        <div class="st">কাঠামোর ব্যাখ্যা</div>
+        <div class="bili"><div class="bili-tabs"><button class="blt active" onclick="switchBili(this)">বাংলা</button><button class="blt" onclick="switchBili(this)">English</button></div><div class="bili-body"><div class="blp active">প্রতিটি HTML ফাইলে ৪টি মূল অংশ থাকে:<br><strong>1. DOCTYPE</strong> — ব্রাউজারকে বলে এটা HTML5<br><strong>2. &lt;html&gt;</strong> — সব কিছুর মূল container<br><strong>3. &lt;head&gt;</strong> — পেজের তথ্য — দেখা যায় না<br><strong>4. &lt;body&gt;</strong> — পেজে যা দেখা যায় সব এখানে</div><div class="blp">Every HTML file has 4 main parts:<br><strong>1. DOCTYPE</strong> — tells the browser this is HTML5<br><strong>2. &lt;html&gt;</strong> — the root container<br><strong>3. &lt;head&gt;</strong> — metadata, not visible<br><strong>4. &lt;body&gt;</strong> — everything visible on the page</div></div></div>
+        <div class="st">পূর্ণ স্ট্রাকচার</div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;!DOCTYPE html&gt;</span>
+<span class="tg">&lt;html <span class="at">lang</span>="<span class="vl">bn</span>"&gt;</span>
+  <span class="tg">&lt;head&gt;</span>
+    <span class="tg">&lt;meta <span class="at">charset</span>="<span class="vl">UTF-8</span>"&gt;</span>
+    <span class="tg">&lt;meta <span class="at">name</span>="<span class="vl">viewport</span>" <span class="at">content</span>="<span class="vl">width=device-width</span>"&gt;</span>
+    <span class="tg">&lt;title&gt;</span>পেজের টাইটেল<span class="tg">&lt;/title&gt;</span>
+    <span class="tg">&lt;link <span class="at">rel</span>="<span class="vl">stylesheet</span>" <span class="at">href</span>="<span class="vl">style.css</span>"&gt;</span>
+  <span class="tg">&lt;/head&gt;</span>
+  <span class="tg">&lt;body&gt;</span>
+    <span class="tg">&lt;h1&gt;</span>আমার ওয়েবসাইট<span class="tg">&lt;/h1&gt;</span>
+  <span class="tg">&lt;/body&gt;</span>
+<span class="tg">&lt;/html&gt;</span></pre></div></div>
+        <div class="ib warn"><strong>⚠️ IMPORTANT</strong><code>charset="UTF-8"</code> না দিলে বাংলা ভাঙতে পারে! সবসময় দেওয়া উচিত।</div>
+      </div>
+
+      <!-- CH03-CH24 placeholders with minimal content for brevity -->
+      <div class="tp" id="tp2">
+        <div class="ch"><div class="ch-tag">Chapter 03 / HTML5</div><h2>ট্যাগ, <em>এলিমেন্ট</em>, অ্যাট্রিবিউট</h2><p>HTML-এর তিনটি মূল building block।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd y">Must Know</span></div></div>
+        <div class="st">Tag vs Element vs Attribute</div>
+        <div class="cmp"><div class="cm-box"><div class="cm-hd" style="background:rgba(245,158,11,.08);color:var(--yel)">🏷️ Tag</div><div class="cm-bd"><div class="cm-r">HTML keyword, angle bracket দিয়ে</div><div class="cm-r">Opening: <code>&lt;p&gt;</code></div><div class="cm-r">Closing: <code>&lt;/p&gt;</code></div><div class="cm-r">Self-closing: <code>&lt;img&gt;</code></div></div></div><div class="cm-box"><div class="cm-hd" style="background:rgba(34,211,160,.08);color:var(--green)">📦 Element</div><div class="cm-bd"><div class="cm-r">Opening tag + Content + Closing tag</div><div class="cm-r"><code>&lt;p&gt;</code> আমার টেক্সট <code>&lt;/p&gt;</code></div><div class="cm-r">Elements nest হতে পারে</div></div></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Attribute Examples</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;a <span class="at">href</span>="<span class="vl">https://google.com</span>" <span class="at">target</span>="<span class="vl">_blank</span>"&gt;</span>Google<span class="tg">&lt;/a&gt;</span>
+<span class="tg">&lt;img <span class="at">src</span>="<span class="vl">photo.jpg</span>" <span class="at">alt</span>="<span class="vl">ছবির বিবরণ</span>"&gt;</span>
+<span class="tg">&lt;div <span class="at">class</span>="<span class="vl">card</span>" <span class="at">id</span>="<span class="vl">main</span>"&gt;</span>Content<span class="tg">&lt;/div&gt;</span></pre></div></div>
+        <div class="ib tip"><strong>💡 TIP</strong><code>id</code> একটা পেজে মাত্র একবার। <code>class</code> যত খুশি ব্যবহার করা যায়।</div>
+      </div>
+
+      <div class="tp" id="tp3">
+        <div class="ch"><div class="ch-tag">Chapter 04 / HTML5</div><h2>টেক্সট <em>এলিমেন্ট</em></h2><p>Heading, paragraph, strong, em — সব text tag।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML — Headings</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;h1&gt;</span>সবচেয়ে বড় — পেজে একবারই<span class="tg">&lt;/h1&gt;</span>
+<span class="tg">&lt;h2&gt;</span>বড় সেকশন টাইটেল<span class="tg">&lt;/h2&gt;</span>
+<span class="tg">&lt;h3&gt;</span>সাব-সেকশন<span class="tg">&lt;/h3&gt;</span>
+<span class="tg">&lt;p&gt;</span>সাধারণ paragraph<span class="tg">&lt;/p&gt;</span>
+<span class="tg">&lt;strong&gt;</span>Bold<span class="tg">&lt;/strong&gt;</span> — <span class="tg">&lt;em&gt;</span>Italic<span class="tg">&lt;/em&gt;</span>
+<span class="tg">&lt;mark&gt;</span>Highlighted<span class="tg">&lt;/mark&gt;</span> — <span class="tg">&lt;del&gt;</span>Strikethrough<span class="tg">&lt;/del&gt;</span>
+<span class="tg">&lt;code&gt;</span>Inline code<span class="tg">&lt;/code&gt;</span>
+<span class="tg">&lt;br&gt;</span>  <span class="cm">&lt;!-- Line break --&gt;</span>
+<span class="tg">&lt;hr&gt;</span>  <span class="cm">&lt;!-- Horizontal line --&gt;</span></pre></div></div>
+        <div class="pv"><div class="pv-bar"><div class="pv-d"><span></span><span></span><span></span></div><span class="pv-l">Preview</span></div><div class="pv-b"><h1 style="font-size:1.8rem;margin:2px 0">H1 — সবচেয়ে বড়</h1><h2 style="font-size:1.4rem;margin:2px 0">H2</h2><h3 style="font-size:1.1rem;margin:2px 0">H3</h3><p style="margin-top:6px">Normal paragraph — <strong>Bold</strong> — <em>Italic</em> — <mark>Highlight</mark></p></div></div>
+      </div>
+
+      <div class="tp" id="tp4">
+        <div class="ch"><div class="ch-tag">Chapter 05 / HTML5</div><h2>লিংক ও <em>ইমেজ</em></h2><p>Anchor আর img — ওয়েবের দুটি সবচেয়ে গুরুত্বপূর্ণ element।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML — Links & Images</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">&lt;!-- External link --&gt;</span>
+<span class="tg">&lt;a <span class="at">href</span>="<span class="vl">https://google.com</span>" <span class="at">target</span>="<span class="vl">_blank</span>"&gt;</span>Google<span class="tg">&lt;/a&gt;</span>
+<span class="cm">&lt;!-- Same page --&gt;</span>
+<span class="tg">&lt;a <span class="at">href</span>="<span class="vl">#about</span>"&gt;</span>About এ যাও<span class="tg">&lt;/a&gt;</span>
+<span class="cm">&lt;!-- Email --&gt;</span>
+<span class="tg">&lt;a <span class="at">href</span>="<span class="vl">mailto:info@site.com</span>"&gt;</span>ইমেইল<span class="tg">&lt;/a&gt;</span>
+<span class="cm">&lt;!-- Image --&gt;</span>
+<span class="tg">&lt;img <span class="at">src</span>="<span class="vl">photo.jpg</span>" <span class="at">alt</span>="<span class="vl">ছবির বিবরণ</span>" <span class="at">loading</span>="<span class="vl">lazy</span>"&gt;</span>
+<span class="tg">&lt;img <span class="at">src</span>="<span class="vl">cover.jpg</span>" <span class="at">alt</span>="<span class="vl">Cover</span>" <span class="at">style</span>="<span class="vl">width:100%;height:auto</span>"&gt;</span></pre></div></div>
+        <div class="ib danger"><strong>⛔ IMPORTANT</strong>Image-এ <code>alt</code> attribute সবসময় দেওয়া উচিত — accessibility ও SEO-এর জন্য।</div>
+      </div>
+
+      <div class="tp" id="tp5">
+        <div class="ch"><div class="ch-tag">Chapter 06 / HTML5</div><h2>লিস্ট ও <em>টেবিল</em></h2><p>Data সুন্দরভাবে সাজাতে list আর table।</p><div class="badges"><span class="bd g">Beginner</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML — Lists & Table</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">&lt;!-- Unordered --&gt;</span>
+<span class="tg">&lt;ul&gt;</span>
+  <span class="tg">&lt;li&gt;</span>HTML<span class="tg">&lt;/li&gt;</span>
+  <span class="tg">&lt;li&gt;</span>CSS<span class="tg">&lt;/li&gt;</span>
+<span class="tg">&lt;/ul&gt;</span>
+<span class="cm">&lt;!-- Ordered --&gt;</span>
+<span class="tg">&lt;ol&gt;</span>
+  <span class="tg">&lt;li&gt;</span>প্রথমে HTML<span class="tg">&lt;/li&gt;</span>
+  <span class="tg">&lt;li&gt;</span>তারপর CSS<span class="tg">&lt;/li&gt;</span>
+<span class="tg">&lt;/ol&gt;</span>
+<span class="cm">&lt;!-- Table --&gt;</span>
+<span class="tg">&lt;table&gt;</span>
+  <span class="tg">&lt;thead&gt;&lt;tr&gt;&lt;th&gt;</span>নাম<span class="tg">&lt;/th&gt;&lt;th&gt;</span>নম্বর<span class="tg">&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</span>
+  <span class="tg">&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;</span>রাফি<span class="tg">&lt;/td&gt;&lt;td&gt;</span>৯৫<span class="tg">&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</span>
+<span class="tg">&lt;/table&gt;</span></pre></div></div>
+      </div>
+
+      <div class="tp" id="tp6">
+        <div class="ch"><div class="ch-tag">Chapter 07 / HTML5</div><h2>ফর্ম ও <em>ইনপুট</em></h2><p>User থেকে তথ্য নেওয়ার সব ধরনের input।</p><div class="badges"><span class="bd b">Foundation</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML — Form</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;form <span class="at">action</span>="<span class="vl">/submit</span>" <span class="at">method</span>="<span class="vl">POST</span>"&gt;</span>
+  <span class="tg">&lt;label <span class="at">for</span>="<span class="vl">name</span>"&gt;</span>নাম:<span class="tg">&lt;/label&gt;</span>
+  <span class="tg">&lt;input <span class="at">type</span>="<span class="vl">text</span>" <span class="at">id</span>="<span class="vl">name</span>" <span class="at">placeholder</span>="<span class="vl">তোমার নাম</span>" <span class="at">required</span>&gt;</span>
+  <span class="tg">&lt;input <span class="at">type</span>="<span class="vl">email</span>" <span class="at">placeholder</span>="<span class="vl">email@example.com</span>"&gt;</span>
+  <span class="tg">&lt;input <span class="at">type</span>="<span class="vl">password</span>" <span class="at">placeholder</span>="<span class="vl">পাসওয়ার্ড</span>"&gt;</span>
+  <span class="tg">&lt;select&gt;</span>
+    <span class="tg">&lt;option&gt;</span>ঢাকা<span class="tg">&lt;/option&gt;</span>
+    <span class="tg">&lt;option&gt;</span>চট্টগ্রাম<span class="tg">&lt;/option&gt;</span>
+  <span class="tg">&lt;/select&gt;</span>
+  <span class="tg">&lt;textarea <span class="at">rows</span>="<span class="vl">4</span>" <span class="at">placeholder</span>="<span class="vl">মন্তব্য</span>"&gt;&lt;/textarea&gt;</span>
+  <span class="tg">&lt;button <span class="at">type</span>="<span class="vl">submit</span>"&gt;</span>জমা দাও<span class="tg">&lt;/button&gt;</span>
+<span class="tg">&lt;/form&gt;</span></pre></div></div>
+        <div class="st">HTML5 নতুন Input Types</div>
+        <div class="cg c3"><div class="ci"><div class="ctag">type="date"</div><p>তারিখ picker</p></div><div class="ci"><div class="ctag">type="color"</div><p>Color picker</p></div><div class="ci"><div class="ctag">type="range"</div><p>Slider</p></div><div class="ci"><div class="ctag">type="time"</div><p>সময় picker</p></div><div class="ci"><div class="ctag">type="search"</div><p>Search box</p></div><div class="ci"><div class="ctag">type="tel"</div><p>Phone number</p></div></div>
+      </div>
+
+      <div class="tp" id="tp7">
+        <div class="ch"><div class="ch-tag">Chapter 08 / HTML5</div><h2>Semantic <em>HTML</em></h2><p>Meaningful tags — SEO, accessibility আর code readability বাড়ায়।</p><div class="badges"><span class="bd b">Foundation</span><span class="bd p">Advanced</span></div></div>
+        <div class="cmp"><div class="cm-box"><div class="cm-hd" style="background:rgba(239,68,68,.08);color:var(--red)">❌ Non-semantic</div><div class="cm-bd"><div class="cm-r"><code>&lt;div id="header"&gt;</code></div><div class="cm-r"><code>&lt;div id="nav"&gt;</code></div><div class="cm-r"><code>&lt;div id="footer"&gt;</code></div></div></div><div class="cm-box"><div class="cm-hd" style="background:rgba(34,211,160,.08);color:var(--green)">✅ Semantic</div><div class="cm-bd"><div class="cm-r"><code>&lt;header&gt;</code></div><div class="cm-r"><code>&lt;nav&gt;</code></div><div class="cm-r"><code>&lt;footer&gt;</code></div></div></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Semantic Layout</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;header&gt;</span>
+  <span class="tg">&lt;nav&gt;&lt;a <span class="at">href</span>="<span class="vl">/</span>"&gt;</span>Home<span class="tg">&lt;/a&gt;&lt;/nav&gt;</span>
+<span class="tg">&lt;/header&gt;</span>
+<span class="tg">&lt;main&gt;</span>
+  <span class="tg">&lt;section&gt;</span>
+    <span class="tg">&lt;article&gt;&lt;h2&gt;</span>ব্লগ পোস্ট<span class="tg">&lt;/h2&gt;&lt;/article&gt;</span>
+  <span class="tg">&lt;/section&gt;</span>
+  <span class="tg">&lt;aside&gt;</span>Sidebar<span class="tg">&lt;/aside&gt;</span>
+<span class="tg">&lt;/main&gt;</span>
+<span class="tg">&lt;footer&gt;&amp;copy; 2024&lt;/footer&gt;</span></pre></div></div>
+      </div>
+
+      <div class="tp" id="tp8">
+        <div class="ch"><div class="ch-tag">Chapter 09 / HTML5</div><h2>মিডিয়া <em>এলিমেন্ট</em></h2><p>Video, audio, iframe — HTML5-এর built-in media support।</p><div class="badges"><span class="bd b">Foundation</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">HTML — Video & Audio</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;video <span class="at">width</span>="<span class="vl">640</span>" <span class="at">controls</span> <span class="at">muted</span> <span class="at">loop</span>&gt;</span>
+  <span class="tg">&lt;source <span class="at">src</span>="<span class="vl">video.mp4</span>" <span class="at">type</span>="<span class="vl">video/mp4</span>"&gt;</span>
+<span class="tg">&lt;/video&gt;</span>
+
+<span class="tg">&lt;audio <span class="at">controls</span>&gt;</span>
+  <span class="tg">&lt;source <span class="at">src</span>="<span class="vl">song.mp3</span>" <span class="at">type</span>="<span class="vl">audio/mpeg</span>"&gt;</span>
+<span class="tg">&lt;/audio&gt;</span>
+
+<span class="cm">&lt;!-- YouTube embed --&gt;</span>
+<span class="tg">&lt;iframe <span class="at">src</span>="<span class="vl">https://youtube.com/embed/ID</span>" <span class="at">allowfullscreen</span>&gt;&lt;/iframe&gt;</span></pre></div></div>
+      </div>
+
+      <div class="tp" id="tp9">
+        <div class="ch"><div class="ch-tag">Chapter 10 / HTML5</div><h2>HTML5 <em>নতুন ফিচার</em></h2><p>Canvas, LocalStorage, Geolocation — HTML5 এর শক্তিশালী APIs।</p><div class="badges"><span class="bd p">Advanced</span><span class="bd r">Modern</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Canvas API</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;canvas <span class="at">id</span>="<span class="vl">myCanvas</span>" <span class="at">width</span>="<span class="vl">400</span>" <span class="at">height</span>="<span class="vl">200</span>"&gt;&lt;/canvas&gt;</span>
+<span class="tg">&lt;script&gt;</span>
+  <span class="kw">const</span> ctx = document.<span class="fn">getElementById</span>(<span class="st2">'myCanvas'</span>).<span class="fn">getContext</span>(<span class="st2">'2d'</span>);
+  ctx.fillStyle = <span class="st2">'#22d3a0'</span>;
+  ctx.<span class="fn">fillRect</span>(<span class="nm">10</span>,<span class="nm">10</span>,<span class="nm">150</span>,<span class="nm">80</span>);
+  ctx.<span class="fn">beginPath</span>();
+  ctx.<span class="fn">arc</span>(<span class="nm">250</span>,<span class="nm">50</span>,<span class="nm">40</span>,<span class="nm">0</span>,Math.PI*<span class="nm">2</span>);
+  ctx.fillStyle = <span class="st2">'#8b5cf6'</span>;
+  ctx.<span class="fn">fill</span>();
+<span class="tg">&lt;/script&gt;</span></pre></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">LocalStorage</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre>localStorage.<span class="fn">setItem</span>(<span class="st2">'name'</span>, <span class="st2">'Tasfik'</span>);
+<span class="kw">const</span> name = localStorage.<span class="fn">getItem</span>(<span class="st2">'name'</span>);
+localStorage.<span class="fn">removeItem</span>(<span class="st2">'name'</span>);</pre></div></div>
+      </div>
+
+      <!-- CSS CHAPTERS -->
+      <div class="tp" id="tp10">
+        <div class="ch"><div class="ch-tag">Chapter 11 / CSS3</div><h2>CSS <em>কি?</em></h2><p>HTML-এর সৌন্দর্য — রঙ, font, layout সব CSS দিয়ে।</p><div class="badges"><span class="bd g">Beginner</span><span class="bd b">Foundation</span></div></div>
+        <div class="st">CSS তিন ভাবে লেখা যায়</div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — 3 Ways</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">/* 1. Inline */</span>
+<span class="tg">&lt;p <span class="at">style</span>="<span class="vl">color:red</span>"&gt;</span>লাল<span class="tg">&lt;/p&gt;</span>
+
+<span class="cm">/* 2. Internal */</span>
+<span class="tg">&lt;style&gt;</span> <span class="sl">p</span>{<span class="pr">color</span>:<span class="nm">blue</span>;} <span class="tg">&lt;/style&gt;</span>
+
+<span class="cm">/* 3. External (সবচেয়ে ভালো) */</span>
+<span class="tg">&lt;link <span class="at">rel</span>="<span class="vl">stylesheet</span>" <span class="at">href</span>="<span class="vl">style.css</span>"&gt;</span></pre></div></div>
+        <div class="st">CSS Rule এর গঠন</div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">h1</span> {
+  <span class="pr">color</span>: <span class="nm">#e11d48</span>;
+  <span class="pr">font-size</span>: <span class="nm">2rem</span>;
+  <span class="pr">text-align</span>: <span class="nm">center</span>;
+}
+<span class="sl">.card</span> {
+  <span class="pr">background</span>: <span class="nm">#fff</span>;
+  <span class="pr">border-radius</span>: <span class="nm">8px</span>;
+  <span class="pr">padding</span>: <span class="nm">20px</span>;
+  <span class="pr">box-shadow</span>: <span class="nm">0 4px 12px rgba(0,0,0,.1)</span>;
+}</pre></div></div>
+      </div>
+
+      <div class="tp" id="tp11">
+        <div class="ch"><div class="ch-tag">Chapter 12 / CSS3</div><h2>CSS <em>সিলেক্টর</em></h2><p>কোন element-কে style দেবে — সেটা নির্বাচন করার পদ্ধতি।</p><div class="badges"><span class="bd b">Foundation</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Selectors</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">*</span>          { <span class="pr">box-sizing</span>: <span class="nm">border-box</span>; }   <span class="cm">/* Universal */</span>
+<span class="sl">h1</span>         { <span class="pr">color</span>: <span class="nm">#333</span>; }              <span class="cm">/* Type */</span>
+<span class="sl">.btn</span>       { <span class="pr">padding</span>: <span class="nm">10px 20px</span>; }      <span class="cm">/* Class */</span>
+<span class="sl">#header</span>    { <span class="pr">background</span>: <span class="nm">#000</span>; }        <span class="cm">/* ID */</span>
+<span class="sl">div p</span>      { <span class="pr">color</span>: <span class="nm">gray</span>; }             <span class="cm">/* Descendant */</span>
+<span class="sl">a:hover</span>    { <span class="pr">color</span>: <span class="nm">red</span>; }              <span class="cm">/* Pseudo-class */</span>
+<span class="sl">.btn::before</span> { <span class="pr">content</span>: <span class="nm">"→ "</span>; }       <span class="cm">/* Pseudo-element */</span>
+<span class="sl">li:nth-child(2n)</span> { <span class="pr">background</span>: <span class="nm">#f5f5f5</span>; }</pre></div></div>
+        <div class="st">Specificity (প্রাধান্য)</div>
+        <div class="stps"><div class="stp"><div class="stp-n">1</div><div class="stp-b"><h4>Inline style</h4><p>Specificity = 1000</p></div></div><div class="stp"><div class="stp-n">2</div><div class="stp-b"><h4>ID selector (#)</h4><p>Specificity = 100</p></div></div><div class="stp"><div class="stp-n">3</div><div class="stp-b"><h4>Class / Attribute / Pseudo-class</h4><p>Specificity = 10</p></div></div><div class="stp"><div class="stp-n">4</div><div class="stp-b"><h4>Type selector (h1, p)</h4><p>Specificity = 1</p></div></div></div>
+      </div>
+
+      <div class="tp" id="tp12">
+        <div class="ch"><div class="ch-tag">Chapter 13 / CSS3</div><h2>CSS <em>বক্স মডেল</em></h2><p>প্রতিটি element একটি box — content, padding, border, margin।</p><div class="badges"><span class="bd y">Must Know</span></div></div>
+        <div class="bm-viz"><div class="bm-m"><div class="bm-l">margin</div><div class="bm-b"><div class="bm-l">border</div><div class="bm-p"><div class="bm-l">padding</div><div class="bm-c"><div class="bm-l">content</div>width × height</div></div></div></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Box Model</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">.box</span> {
+  <span class="pr">width</span>: <span class="nm">300px</span>;
+  <span class="pr">padding</span>: <span class="nm">20px</span>;
+  <span class="pr">border</span>: <span class="nm">2px solid #333</span>;
+  <span class="pr">border-radius</span>: <span class="nm">8px</span>;
+  <span class="pr">margin</span>: <span class="nm">0 auto</span>;
+  <span class="pr">box-sizing</span>: <span class="nm">border-box</span>; <span class="cm">/* সবসময় দাও */</span>
+}</pre></div></div>
+        <div class="ib tip"><strong>💡 Best Practice</strong>সবসময় <code>* { box-sizing: border-box; }</code> দিয়ে শুরু করো।</div>
+      </div>
+
+      <div class="tp" id="tp13">
+        <div class="ch"><div class="ch-tag">Chapter 14 / CSS3</div><h2>CSS <em>টাইপোগ্রাফি</em></h2><p>Font, size, weight, line-height — text সুন্দর করার সব উপায়।</p><div class="badges"><span class="bd b">Foundation</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Typography</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">body</span> {
+  <span class="pr">font-family</span>: <span class="nm">'Noto Sans Bengali', sans-serif</span>;
+  <span class="pr">font-size</span>: <span class="nm">16px</span>;
+  <span class="pr">line-height</span>: <span class="nm">1.7</span>;
+}
+<span class="sl">h1</span> {
+  <span class="pr">font-size</span>: <span class="fn">clamp</span>(<span class="nm">1.8rem, 5vw, 3.5rem</span>);
+  <span class="pr">font-weight</span>: <span class="nm">700</span>;
+  <span class="pr">letter-spacing</span>: <span class="nm">-0.02em</span>;
+}
+<span class="sl">.truncate</span> {
+  <span class="pr">white-space</span>: <span class="nm">nowrap</span>;
+  <span class="pr">overflow</span>: <span class="nm">hidden</span>;
+  <span class="pr">text-overflow</span>: <span class="nm">ellipsis</span>;
+}</pre></div></div>
+        <div class="ib tip"><strong>💡 Units</strong><code>rem</code> ব্যবহার করো font-size-এর জন্য — <code>1rem = 16px</code></div>
+      </div>
+
+      <div class="tp" id="tp14">
+        <div class="ch"><div class="ch-tag">Chapter 15 / CSS3</div><h2>রঙ ও <em>ব্যাকগ্রাউন্ড</em></h2><p>HEX, RGB, HSL, Gradient — CSS-এর সব color system।</p><div class="badges"><span class="bd b">Foundation</span><span class="bd p">Advanced</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Colors & Gradients</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="pr">color</span>: <span class="nm">#e11d48</span>;                  <span class="cm">/* HEX */</span>
+<span class="pr">color</span>: <span class="nm">rgb(225, 29, 72)</span>;          <span class="cm">/* RGB */</span>
+<span class="pr">color</span>: <span class="nm">rgba(225, 29, 72, .5)</span>;     <span class="cm">/* RGBA */</span>
+<span class="pr">color</span>: <span class="nm">hsl(350, 80%, 50%)</span>;        <span class="cm">/* HSL */</span>
+
+<span class="cm">/* Gradients */</span>
+<span class="pr">background</span>: <span class="fn">linear-gradient</span>(<span class="nm">135deg, #667eea, #764ba2</span>);
+<span class="pr">background</span>: <span class="fn">radial-gradient</span>(<span class="nm">circle, #43e97b, #38f9d7</span>);
+
+<span class="cm">/* Text gradient */</span>
+<span class="sl">.gradient-text</span> {
+  <span class="pr">background</span>: <span class="fn">linear-gradient</span>(<span class="nm">90deg, #22d3a0, #8b5cf6</span>);
+  <span class="nm">-webkit-background-clip</span>: <span class="pr">text</span>;
+  <span class="nm">-webkit-text-fill-color</span>: <span class="pr">transparent</span>;
+}</pre></div></div>
+        <div class="sw-row"><div class="sw" style="background:linear-gradient(135deg,#667eea,#764ba2)"></div><div class="sw" style="background:linear-gradient(to right,#f093fb,#f5576c)"></div><div class="sw" style="background:linear-gradient(135deg,#43e97b,#38f9d7)"></div><div class="sw" style="background:linear-gradient(135deg,#fa709a,#fee140)"></div><div class="sw" style="background:radial-gradient(circle,#22d3a0,#0d9488)"></div></div>
+      </div>
+
+      <div class="tp" id="tp15">
+        <div class="ch"><div class="ch-tag">Chapter 16 / CSS3</div><h2>Display ও <em>Position</em></h2><p>Element কোথায় থাকবে — layout-এর ভিত্তি।</p><div class="badges"><span class="bd b">Foundation</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Display & Position</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">.block</span>   { <span class="pr">display</span>: <span class="nm">block</span>; }        <span class="cm">/* সম্পূর্ণ লাইন */</span>
+<span class="sl">.inline</span>  { <span class="pr">display</span>: <span class="nm">inline</span>; }
+<span class="sl">.flex</span>    { <span class="pr">display</span>: <span class="nm">flex</span>; }
+<span class="sl">.grid</span>    { <span class="pr">display</span>: <span class="nm">grid</span>; }
+<span class="sl">.hidden</span>  { <span class="pr">display</span>: <span class="nm">none</span>; }
+
+<span class="sl">.relative</span> { <span class="pr">position</span>: <span class="nm">relative</span>; }
+<span class="sl">.absolute</span> { <span class="pr">position</span>: <span class="nm">absolute</span>; <span class="pr">top</span>:<span class="nm">0</span>; <span class="pr">right</span>:<span class="nm">0</span>; }
+<span class="sl">.fixed</span>    { <span class="pr">position</span>: <span class="nm">fixed</span>; <span class="pr">top</span>:<span class="nm">0</span>; <span class="pr">z-index</span>:<span class="nm">100</span>; }
+<span class="sl">.sticky</span>   { <span class="pr">position</span>: <span class="nm">sticky</span>; <span class="pr">top</span>:<span class="nm">20px</span>; }</pre></div></div>
+        <div class="ib note"><strong>📌 Tip</strong><code>absolute</code> position-এ parent-এ <code>position: relative</code> দিতে হবে।</div>
+      </div>
+
+      <div class="tp" id="tp16">
+        <div class="ch"><div class="ch-tag">Chapter 17 / CSS3</div><h2>CSS <em>Flexbox</em></h2><p>1D layout — row বা column — সহজ এবং শক্তিশালী।</p><div class="badges"><span class="bd y">Must Know</span><span class="bd p">Important</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Flexbox</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">.container</span> {
+  <span class="pr">display</span>: <span class="nm">flex</span>;
+  <span class="pr">flex-direction</span>: <span class="nm">row</span>;        <span class="cm">/* row | column */</span>
+  <span class="pr">flex-wrap</span>: <span class="nm">wrap</span>;
+  <span class="pr">justify-content</span>: <span class="nm">center</span>;   <span class="cm">/* Main axis */</span>
+  <span class="pr">align-items</span>: <span class="nm">center</span>;       <span class="cm">/* Cross axis */</span>
+  <span class="pr">gap</span>: <span class="nm">16px</span>;
+}
+<span class="sl">.item</span> {
+  <span class="pr">flex</span>: <span class="nm">1 1 200px</span>;
+  <span class="pr">align-self</span>: <span class="nm">flex-start</span>;
+}
+<span class="cm">/* Perfect center */</span>
+<span class="sl">.center</span> { <span class="pr">display</span>:<span class="nm">flex</span>; <span class="pr">place-items</span>:<span class="nm">center</span>; }</pre></div></div>
+        <div class="pv"><div class="pv-bar"><div class="pv-d"><span></span><span></span><span></span></div><span class="pv-l">Flexbox Preview</span></div><div class="pv-b"><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><div style="background:#e0f2fe;border:1px solid #7dd3fc;padding:8px 14px;border-radius:5px;font-size:.82rem">Item 1</div><div style="background:#dcfce7;border:1px solid #86efac;padding:8px 14px;border-radius:5px;font-size:.82rem;flex:1">Item 2 (flex:1)</div><div style="background:#fef9c3;border:1px solid #fde047;padding:8px 14px;border-radius:5px;font-size:.82rem">Item 3</div></div><div style="display:flex;justify-content:center;align-items:center;height:60px;background:#f8fafc;border:1px dashed #ccc;border-radius:5px;font-size:.82rem;color:#555">justify-content: center + align-items: center</div></div></div>
+      </div>
+
+      <div class="tp" id="tp17">
+        <div class="ch"><div class="ch-tag">Chapter 18 / CSS3</div><h2>CSS <em>Grid</em></h2><p>2D layout — rows আর columns একসাথে।</p><div class="badges"><span class="bd p">Advanced</span><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Grid</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">.grid</span> {
+  <span class="pr">display</span>: <span class="nm">grid</span>;
+  <span class="pr">grid-template-columns</span>: <span class="fn">repeat</span>(<span class="nm">3, 1fr</span>);
+  <span class="cm">/* Auto-responsive — কোনো media query ছাড়া */</span>
+  <span class="pr">grid-template-columns</span>: <span class="fn">repeat</span>(<span class="nm">auto-fill, minmax(200px, 1fr)</span>);
+  <span class="pr">gap</span>: <span class="nm">20px</span>;
+}
+<span class="sl">.wide</span> { <span class="pr">grid-column</span>: <span class="nm">span 2</span>; }
+<span class="sl">.full</span> { <span class="pr">grid-column</span>: <span class="nm">1 / -1</span>; }
+
+<span class="cm">/* Named areas */</span>
+<span class="sl">.layout</span> {
+  <span class="pr">grid-template-areas</span>:
+    <span class="st2">"header  header"</span>
+    <span class="st2">"sidebar main  "</span>
+    <span class="st2">"footer  footer"</span>;
+}</pre></div></div>
+        <div class="pv"><div class="pv-bar"><div class="pv-d"><span></span><span></span><span></span></div><span class="pv-l">Grid Preview</span></div><div class="pv-b"><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"><div style="background:#e0f2fe;border:1px solid #7dd3fc;padding:10px;border-radius:5px;text-align:center;font-size:.8rem">1</div><div style="background:#dcfce7;border:1px solid #86efac;padding:10px;border-radius:5px;text-align:center;font-size:.8rem;grid-column:span 2">2 (span 2)</div><div style="background:#fef9c3;border:1px solid #fde047;padding:10px;border-radius:5px;text-align:center;font-size:.8rem">3</div><div style="background:#fce7f3;border:1px solid #f9a8d4;padding:10px;border-radius:5px;text-align:center;font-size:.8rem">4</div><div style="background:#ede9fe;border:1px solid #c4b5fd;padding:10px;border-radius:5px;text-align:center;font-size:.8rem">5</div></div></div></div>
+      </div>
+
+      <div class="tp" id="tp18">
+        <div class="ch"><div class="ch-tag">Chapter 19 / CSS3</div><h2>Responsive <em>Design</em></h2><p>Mobile, tablet, desktop — সব screen-এ সুন্দর দেখানো।</p><div class="badges"><span class="bd y">Must Know</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Media Queries</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">/* Desktop (default) */</span>
+<span class="sl">.container</span> { <span class="pr">grid-template-columns</span>: <span class="nm">repeat(4, 1fr)</span>; }
+
+<span class="cm">/* Tablet ≤ 991px */</span>
+<span class="kw">@media</span> (max-width: <span class="nm">991px</span>) {
+  <span class="sl">.container</span> { <span class="pr">grid-template-columns</span>: <span class="nm">repeat(2, 1fr)</span>; }
+}
+
+<span class="cm">/* Mobile ≤ 767px */</span>
+<span class="kw">@media</span> (max-width: <span class="nm">767px</span>) {
+  <span class="sl">.container</span> { <span class="pr">grid-template-columns</span>: <span class="nm">1fr</span>; }
+  <span class="sl">.nav-links</span> { <span class="pr">display</span>: <span class="nm">none</span>; }
+}
+
+<span class="cm">/* Dark mode */</span>
+<span class="kw">@media</span> (prefers-color-scheme: dark) {
+  <span class="sl">body</span> { <span class="pr">background</span>: <span class="nm">#111</span>; }
+}</pre></div></div>
+        <div class="ib tip"><strong>💡 Responsive Image</strong><code>img { width: 100%; height: auto; }</code> দিলে image নিজে নিজে responsive হয়।</div>
+      </div>
+
+      <div class="tp" id="tp19">
+        <div class="ch"><div class="ch-tag">Chapter 20 / CSS3</div><h2>CSS <em>Animation</em></h2><p>Transition, Transform, Keyframe — CSS দিয়ে প্রাণবন্ত করো।</p><div class="badges"><span class="bd p">Advanced</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Transition + Transform + Keyframe</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">.btn</span> {
+  <span class="pr">transition</span>: <span class="nm">all .3s ease</span>;
+}
+<span class="sl">.btn:hover</span> {
+  <span class="pr">transform</span>: <span class="fn">translateY</span>(<span class="nm">-3px</span>) <span class="fn">scale</span>(<span class="nm">1.02</span>);
+  <span class="pr">box-shadow</span>: <span class="nm">0 8px 24px rgba(0,0,0,.15)</span>;
+}
+
+<span class="kw">@keyframes</span> <span class="fn">fadeIn</span> {
+  <span class="nm">from</span> { <span class="pr">opacity</span>: <span class="nm">0</span>; <span class="pr">transform</span>: <span class="fn">translateY</span>(<span class="nm">20px</span>); }
+  <span class="nm">to</span>   { <span class="pr">opacity</span>: <span class="nm">1</span>; <span class="pr">transform</span>: <span class="fn">translateY</span>(<span class="nm">0</span>); }
+}
+<span class="kw">@keyframes</span> <span class="fn">pulse</span> {
+  <span class="nm">0%,100%</span> { <span class="pr">transform</span>: <span class="fn">scale</span>(<span class="nm">1</span>); }
+  <span class="nm">50%</span>     { <span class="pr">transform</span>: <span class="fn">scale</span>(<span class="nm">1.1</span>); }
+}
+<span class="sl">.animate</span> { <span class="pr">animation</span>: <span class="nm">fadeIn .6s ease forwards</span>; }</pre></div></div>
+        <div class="st">Live Demo</div>
+        <div class="ad-wrap"><div class="ad-item"><div class="ad-box a-fade" style="background:var(--green)"></div><div class="ad-l">fade</div></div><div class="ad-item"><div class="ad-box a-bounce" style="background:var(--yel)"></div><div class="ad-l">bounce</div></div><div class="ad-item"><div class="ad-ring a-spin" style="border-color:var(--purp)"></div><div class="ad-l">spin</div></div><div class="ad-item"><div class="ad-box a-pulse" style="background:var(--pink);border-radius:50%"></div><div class="ad-l">pulse</div></div></div>
+      </div>
+
+      <div class="tp" id="tp20">
+        <div class="ch"><div class="ch-tag">Chapter 21 / CSS3</div><h2>CSS <em>ভেরিয়েবল</em></h2><p>Custom Properties — একবার define, সব জায়গায় ব্যবহার।</p><div class="badges"><span class="bd p">Advanced</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">CSS — Custom Properties</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="sl">:root</span> {
+  --<span class="pr">primary</span>:   <span class="nm">#22d3a0</span>;
+  --<span class="pr">secondary</span>: <span class="nm">#8b5cf6</span>;
+  --<span class="pr">space-md</span>:  <span class="nm">16px</span>;
+  --<span class="pr">radius</span>:    <span class="nm">8px</span>;
+}
+<span class="sl">.btn</span> {
+  <span class="pr">background</span>:    <span class="fn">var</span>(--primary);
+  <span class="pr">border-radius</span>: <span class="fn">var</span>(--radius);
+  <span class="pr">padding</span>:       <span class="fn">var</span>(--space-md);
+}
+<span class="cm">/* Dark mode */</span>
+<span class="kw">@media</span> (prefers-color-scheme: dark) {
+  <span class="sl">:root</span> { --<span class="pr">bg</span>: <span class="nm">#111</span>; }
+}
+<span class="cm">/* JS দিয়ে পরিবর্তন */</span>
+document.documentElement.style.<span class="fn">setProperty</span>(<span class="st2">"--primary"</span>, <span class="st2">"red"</span>);</pre></div></div>
+        <div class="ib tip"><strong>💡 কেন ব্যবহার করবো?</strong>Theme পরিবর্তন সহজ, consistency বাড়ে, একটা জায়গায় পরিবর্তন করলে সব জায়গায় update হয়।</div>
+      </div>
+
+      <div class="tp" id="tp21">
+        <div class="ch"><div class="ch-tag">Chapter 22 / CSS3</div><h2>CSS3 <em>নতুন ফিচার</em></h2><p>Filter, Clip-path, Container Query, :has() — আধুনিক CSS।</p><div class="badges"><span class="bd p">Advanced</span><span class="bd r">Modern</span></div></div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Modern CSS</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="cm">/* Glassmorphism */</span>
+<span class="sl">.glass</span> {
+  <span class="pr">background</span>: <span class="nm">rgba(255,255,255,.1)</span>;
+  <span class="pr">backdrop-filter</span>: <span class="fn">blur</span>(<span class="nm">16px</span>);
+  <span class="pr">border</span>: <span class="nm">1px solid rgba(255,255,255,.2)</span>;
+}
+
+<span class="cm">/* Filter */</span>
+<span class="sl">.img:hover</span> { <span class="pr">filter</span>: <span class="fn">brightness</span>(<span class="nm">1.2</span>) <span class="fn">saturate</span>(<span class="nm">130%</span>); }
+
+<span class="cm">/* Clip-path */</span>
+<span class="sl">.circle</span>   { <span class="pr">clip-path</span>: <span class="fn">circle</span>(<span class="nm">50%</span>); }
+<span class="sl">.triangle</span> { <span class="pr">clip-path</span>: <span class="fn">polygon</span>(<span class="nm">50% 0%, 0% 100%, 100% 100%</span>); }
+
+<span class="cm">/* Container Query (2023+) */</span>
+<span class="sl">.wrapper</span> { <span class="pr">container-type</span>: <span class="nm">inline-size</span>; }
+<span class="kw">@container</span> (min-width: <span class="nm">400px</span>) {
+  <span class="sl">.card</span> { <span class="pr">display</span>: <span class="nm">flex</span>; }
+}
+
+<span class="cm">/* :has() parent selector */</span>
+<span class="sl">.card:has(img)</span> { <span class="pr">padding</span>: <span class="nm">0</span>; }
+<span class="sl">.video-box</span> { <span class="pr">aspect-ratio</span>: <span class="nm">16 / 9</span>; }</pre></div></div>
+      </div>
+
+      <div class="tp" id="tp22">
+        <div class="ch"><div class="ch-tag">Chapter 23 / Project</div><h2>পোর্টফোলিও <em>প্রজেক্ট</em></h2><p>সব শেখা জ্ঞান দিয়ে একটা পূর্ণ পোর্টফোলিও তৈরি করো।</p><div class="badges"><span class="bd p">Project</span><span class="bd y">Practice</span></div></div>
+        <div class="ib note"><strong>📋 প্রজেক্ট প্ল্যান</strong>Hero, About, Skills, Projects, Contact — ৫টি section-এর একটি পূর্ণ portfolio।</div>
+        <div class="cb"><div class="cb-h"><div class="cb-d"><span></span><span></span><span></span></div><span class="cb-l">Portfolio HTML</span><button class="cb-cp" onclick="copyCode(this)">Copy</button></div><div class="cb-b"><pre><span class="tg">&lt;!DOCTYPE html&gt;</span>
+<span class="tg">&lt;html <span class="at">lang</span>="<span class="vl">bn</span>"&gt;</span>
+<span class="tg">&lt;head&gt;</span>
+  <span class="tg">&lt;meta <span class="at">charset</span>="<span class="vl">UTF-8</span>"&gt;</span>
+  <span class="tg">&lt;meta <span class="at">name</span>="<span class="vl">viewport</span>" <span class="at">content</span>="<span class="vl">width=device-width, initial-scale=1.0</span>"&gt;</span>
+  <span class="tg">&lt;title&gt;</span>আমার পোর্টফোলিও<span class="tg">&lt;/title&gt;</span>
+<span class="tg">&lt;/head&gt;</span>
+<span class="tg">&lt;body&gt;</span>
+  <span class="tg">&lt;header&gt;</span>
+    <span class="tg">&lt;nav&gt;</span>
+      <span class="tg">&lt;div <span class="at">class</span>="<span class="vl">logo</span>"&gt;</span>Tasfik<span class="tg">&lt;/div&gt;</span>
+      <span class="tg">&lt;ul&gt;</span>
+        <span class="tg">&lt;li&gt;&lt;a <span class="at">href</span>="<span class="vl">#about</span>"&gt;</span>About<span class="tg">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tg">&lt;li&gt;&lt;a <span class="at">href</span>="<span class="vl">#skills</span>"&gt;</span>Skills<span class="tg">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tg">&lt;li&gt;&lt;a <span class="at">href</span>="<span class="vl">#contact</span>"&gt;</span>Contact<span class="tg">&lt;/a&gt;&lt;/li&gt;</span>
+      <span class="tg">&lt;/ul&gt;</span>
+    <span class="tg">&lt;/nav&gt;</span>
+  <span class="tg">&lt;/header&gt;</span>
+  <span class="tg">&lt;main&gt;</span>
+    <span class="tg">&lt;section <span class="at">class</span>="<span class="vl">hero</span>"&gt;</span>
+      <span class="tg">&lt;h1&gt;</span>হ্যালো, আমি <span class="tg">&lt;span&gt;</span>তাসফিক<span class="tg">&lt;/span&gt;&lt;/h1&gt;</span>
+      <span class="tg">&lt;p&gt;</span>Frontend Developer<span class="tg">&lt;/p&gt;</span>
+      <span class="tg">&lt;a <span class="at">href</span>="<span class="vl">#projects</span>" <span class="at">class</span>="<span class="vl">btn</span>"&gt;</span>আমার কাজ দেখো<span class="tg">&lt;/a&gt;</span>
+    <span class="tg">&lt;/section&gt;</span>
+  <span class="tg">&lt;/main&gt;</span>
+  <span class="tg">&lt;footer&gt;&lt;p&gt;</span>&amp;copy; 2024 তাসফিক<span class="tg">&lt;/p&gt;&lt;/footer&gt;</span>
+<span class="tg">&lt;/body&gt;</span>
+<span class="tg">&lt;/html&gt;</span></pre></div></div>
+      </div>
+
+      <div class="tp" id="tp23">
+        <div class="ch"><div class="ch-tag">Chapter 24 / Reference</div><h2>HTML &amp; CSS <em>Cheat Sheet</em></h2><p>Quick reference — সব important tags আর properties এক জায়গায়।</p><div class="badges"><span class="bd b">Reference</span></div></div>
+        <div class="tbl-wrap" style="overflow-x:auto">
+        <table class="tbl">
+          <thead><tr><th>HTML Tag</th><th>কাজ</th></tr></thead>
+          <tbody>
+            <tr><td>&lt;!DOCTYPE html&gt;</td><td>HTML5 declaration</td></tr>
+            <tr><td>&lt;html lang="bn"&gt;</td><td>Root element</td></tr>
+            <tr><td>&lt;head&gt; / &lt;body&gt;</td><td>Meta / Visible content</td></tr>
+            <tr><td>&lt;h1&gt;–&lt;h6&gt;</td><td>Headings</td></tr>
+            <tr><td>&lt;p&gt; / &lt;span&gt; / &lt;div&gt;</td><td>Text / Inline / Block</td></tr>
+            <tr><td>&lt;a href=""&gt;</td><td>Hyperlink</td></tr>
+            <tr><td>&lt;img src="" alt=""&gt;</td><td>Image</td></tr>
+            <tr><td>&lt;ul&gt; &lt;ol&gt; &lt;li&gt;</td><td>Lists</td></tr>
+            <tr><td>&lt;header&gt; &lt;nav&gt; &lt;main&gt; &lt;footer&gt;</td><td>Semantic tags</td></tr>
+            <tr><td>&lt;form&gt; &lt;input&gt; &lt;button&gt;</td><td>User input</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="tbl-wrap" style="overflow-x:auto;margin-top:16px">
+        <table class="tbl">
+          <thead><tr><th>CSS Property</th><th>Example</th><th>কাজ</th></tr></thead>
+          <tbody>
+            <tr><td>color / background</td><td>#333, gradient</td><td>রঙ</td></tr>
+            <tr><td>font-size / weight</td><td>1rem, 700</td><td>Text আকার</td></tr>
+            <tr><td>margin / padding</td><td>0 auto, 16px</td><td>Space</td></tr>
+            <tr><td>display</td><td>flex, grid, none</td><td>Display type</td></tr>
+            <tr><td>position</td><td>relative, fixed</td><td>Position</td></tr>
+            <tr><td>flex / grid</td><td>1fr, repeat(3,1fr)</td><td>Layout</td></tr>
+            <tr><td>transition / animation</td><td>all .3s ease</td><td>Motion</td></tr>
+            <tr><td>border-radius</td><td>8px, 50%</td><td>গোলাকার</td></tr>
+            <tr><td>box-shadow</td><td>0 4px 12px rgba()</td><td>Shadow</td></tr>
+            <tr><td>filter</td><td>blur(4px), grayscale()</td><td>Effects</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="st">Unit Reference</div>
+        <div class="cg c3"><div class="ci"><div class="ctag">px</div><p>Fixed size — সব সময় same</p></div><div class="ci"><div class="ctag">rem</div><p>Root font-size এর গুণিতক</p></div><div class="ci"><div class="ctag">%</div><p>Parent-এর শতকরা</p></div><div class="ci"><div class="ctag">vw/vh</div><p>Viewport এর %</p></div><div class="ci"><div class="ctag">fr</div><p>Grid available space</p></div><div class="ci"><div class="ctag">em</div><p>Parent font-size গুণিতক</p></div></div>
+        <div class="ib tip" style="margin-top:20px"><strong>🎓 পরবর্তী ধাপ</strong>JavaScript শেখো — ওয়েব interactive হবে। তারপর React.js! GitHub: <a href="https://github.com/mdtasfik-dev" target="_blank" style="color:var(--green)">@mdtasfik-dev</a></div>
+      </div>
+
+    </div><!-- /ca -->
+  </div><!-- /main-w -->
+</div><!-- /app -->
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════ -->
+<footer class="sf">
+  <div class="f-grid">
+    <div class="f-brand">
+      <div class="f-blogo">HTML &amp; CSS Hero</div>
+      <p>বাংলায় সম্পূর্ণ HTML5 ও CSS3 শেখার গাইড। Beginner থেকে Advanced — সব কিছু এক জায়গায়।</p>
+      <div class="f-by">Made with <span class="f-h">♥</span> by MD.Tasfik</div>
+    </div>
+    <div class="f-col">
+      <h4>HTML5</h4>
+      <span onclick="jumpTo(0)">HTML কি?</span>
+      <span onclick="jumpTo(1)">HTML স্ট্রাকচার</span>
+      <span onclick="jumpTo(3)">টেক্সট Elements</span>
+      <span onclick="jumpTo(6)">ফর্ম ও ইনপুট</span>
+      <span onclick="jumpTo(7)">Semantic HTML</span>
+      <span onclick="jumpTo(9)">HTML5 ফিচার</span>
+    </div>
+    <div class="f-col">
+      <h4>CSS3</h4>
+      <span onclick="jumpTo(11)">Selectors</span>
+      <span onclick="jumpTo(12)">Box Model</span>
+      <span onclick="jumpTo(16)">Flexbox</span>
+      <span onclick="jumpTo(17)">CSS Grid</span>
+      <span onclick="jumpTo(19)">Animation</span>
+      <span onclick="jumpTo(21)">CSS3 ফিচার</span>
+    </div>
+    <div class="f-col">
+      <h4>Resources</h4>
+      <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+      <a href="https://css-tricks.com" target="_blank" rel="noopener">CSS-Tricks</a>
+      <a href="https://web.dev" target="_blank" rel="noopener">web.dev</a>
+      <a href="https://caniuse.com" target="_blank" rel="noopener">Can I Use</a>
+      <a href="https://codepen.io" target="_blank" rel="noopener">CodePen</a>
+      <a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a>
+    </div>
+  </div>
+  <div class="f-bot">
+    <!-- <div class="f-copy">&copy; 2024 <b>MD.Tasfik</b> — সকল অধিকার সংরক্ষিত</div> -->
+    <div class="f-copy">© 2026 Md. Tasfik. All rights reserved. | Built with ❤️ by Md. Tasfik</div>
+    <div class="f-tags">
+      <span class="ftag">HTML5</span><span class="ftag">CSS3</span>
+      <span class="ftag">Responsive</span><span class="ftag">Bilingual</span><span class="ftag">GitHub Pages</span>
+    </div>
+    <a class="gh-l" href="https://github.com/mdtasfik-dev" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+      @mdtasfik-dev
+    </a>
+  </div>
+</footer>
+
+<script>
+/* ── State ── */
+let current = 0;
+const total = 24;
+const done = new Set();
+
+const titles = [
+  'HTML কি?','HTML স্ট্রাকচার','ট্যাগ, এলিমেন্ট, অ্যাট্রিবিউট','টেক্সট এলিমেন্ট',
+  'লিংক ও ইমেজ','লিস্ট ও টেবিল','ফর্ম ও ইনপুট','Semantic HTML',
+  'মিডিয়া এলিমেন্ট','HTML5 নতুন ফিচার','CSS কি?','Selectors',
+  'Box Model','Typography','রঙ ও Background','Display ও Position',
+  'Flexbox','CSS Grid','Responsive Design','Animation',
+  'CSS Variables','CSS3 নতুন ফিচার','পোর্টফোলিও প্রজেক্ট','Cheat Sheet'
+];
+
+/* ── Theme ── */
+function toggleTheme() {
+  const isLight = document.body.classList.toggle('light');
+  const btn = document.getElementById('theme-btn');
+  btn.textContent = isLight ? '🌙' : '☀️';
+  // flip: light mode shows moon (to go dark), dark mode shows sun (to go light)
+  btn.textContent = isLight ? '🌙' : '☀️';
+  document.getElementById('theme-meta').setAttribute('content', isLight ? '#f4f4f8' : '#09090d');
+  localStorage.setItem('theme', isLight ? 'light' : 'dark');
+}
+(function initTheme() {
+  const saved = localStorage.getItem('theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  if (saved === 'light' || (!saved && !prefersDark)) {
+    document.body.classList.add('light');
+    document.getElementById('theme-btn').textContent = '🌙';
+    document.getElementById('theme-meta').setAttribute('content', '#f4f4f8');
+  } else {
+    document.getElementById('theme-btn').textContent = '☀️';
+  }
+})();
+
+/* ── Switch Tab ── */
+function switchTab(n) {
+  document.getElementById('tp'+current).classList.remove('active');
+  document.getElementById('nb'+current).classList.remove('active');
+  done.add(current);
+  document.getElementById('nb'+current).classList.add('done');
+
+  current = n;
+  document.getElementById('tp'+current).classList.add('active');
+  document.getElementById('nb'+current).classList.add('active');
+
+  document.getElementById('tb-title').textContent = titles[n];
+  document.getElementById('tb-sub').textContent = 'Chapter ' + (n+1) + ' of ' + total;
+
+  const prev = document.getElementById('btn-prev');
+  const next = document.getElementById('btn-next');
+  prev.disabled = n === 0;
+  next.disabled = n === total-1;
+
+  updateProgress();
+  document.getElementById('ca').scrollTo({top:0, behavior:'smooth'});
+  closeSidebar();
+}
+
+function goNav(dir) {
+  const next = current + dir;
+  if (next >= 0 && next < total) switchTab(next);
+}
+
+function jumpTo(n) {
+  document.getElementById('app').scrollIntoView({behavior:'smooth'});
+  setTimeout(() => switchTab(n), 350);
+}
+
+/* ── Progress ── */
+function updateProgress() {
+  const pct = Math.round((done.size / total) * 100);
+  document.getElementById('prog-pct').textContent = pct + '%';
+  document.getElementById('prog-f').style.width = pct + '%';
+}
+
+/* ── Bilingual toggle ── */
+function switchBili(btn) {
+  const tabs = btn.closest('.bili-tabs').querySelectorAll('.blt');
+  const panes = btn.closest('.bili').querySelectorAll('.blp');
+  const idx = [...tabs].indexOf(btn);
+  tabs.forEach(t => t.classList.remove('active'));
+  panes.forEach(p => p.classList.remove('active'));
+  tabs[idx].classList.add('active');
+  panes[idx].classList.add('active');
+}
+
+/* ── Copy Code ── */
+function copyCode(btn) {
+  const text = btn.closest('.cb').querySelector('pre').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = 'Copied!';
+    btn.style.color = 'var(--green)';
+    setTimeout(() => { btn.textContent = 'Copy'; btn.style.color = ''; }, 1800);
+  }).catch(() => {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+  });
+}
+
+/* ── Mobile sidebar ── */
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('open');
+  document.getElementById('overlay').classList.toggle('open');
+  document.body.style.overflow = document.getElementById('sidebar').classList.contains('open') ? 'hidden' : '';
+}
+function closeSidebar() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+/* ── Keyboard navigation ── */
+document.addEventListener('keydown', function(e) {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') goNav(1);
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') goNav(-1);
+  if (e.key === 'Escape') closeSidebar();
+});
+
+/* ── Swipe support (mobile) ── */
+let touchStartX = 0;
+document.getElementById('ca').addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, {passive:true});
+document.getElementById('ca').addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  if (Math.abs(dx) > 60) goNav(dx < 0 ? 1 : -1);
+}, {passive:true});
+
+/* Sidebar swipe open */
+document.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, {passive:true});
+document.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  if (dx > 80 && touchStartX < 30) toggleSidebar();
+}, {passive:true});
+</script>
+</body>
+</html>
